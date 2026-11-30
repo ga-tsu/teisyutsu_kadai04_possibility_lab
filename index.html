@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discovery Share</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main id="discovery-share">
+
+        <!-- 01 ヘッダー -->
+        <header class="hero">
+            <p class="eyebrow">POSSIBILITY LAB / MODULE 01</p>
+            <h1>Discovery Share</h1>
+            <p>誰かの発見が、あなたの可能性に。</p>
+        </header>
+
+
+        <!-- 02 投稿フォーム -->
+        <section class="card">
+
+            <h2>今日の発見を共有しよう</h2>
+
+            <div class="form-group">
+                <label for="name">ニックネーム</label>
+                <input type="text" id="name"
+                    placeholder="ニックネームを入力"
+                    maxlength="30"
+                    autocomplete="off">
+            </div>
+
+            <div class="form-group">
+                <label for="action">何を試してみましたか？</label>
+                <textarea id="action" rows="3"
+                    maxlength="300"
+                    placeholder="これまでやったことのなかったこと、小さな挑戦など"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="discovery">どんな意外な発見がありましたか？</label>
+                <textarea id="discovery" rows="4"
+                    maxlength="500"
+                    placeholder="意外にできたこと、経験が活かせたことなど"></textarea>
+            </div>
+
+            <button type="button" id="send">
+                発見を共有する
+            </button>
+
+            <p id="status" role="status"></p>
+
+            <p class="privacy-note">
+                この投稿は公開されます。
+                個人情報や機密情報は入力しないでください。
+            </p>
+
+        </section>
+
+
+        <!-- 03 投稿一覧 -->
+        <section class="feed">
+
+            <div class="feed-heading">
+                <h2>みんなの発見</h2>
+                <p><span id="count">0</span> 件</p>
+            </div>
+
+            <p id="empty">
+                まだ投稿がありません。
+            </p>
+
+            <!-- Firebaseのデータを表示する場所 -->
+            <div id="output"></div>
+
+        </section>
+
+
+        <!-- 04 フッター -->
+        <footer>
+            <p>Possibility Lab / Module 01</p>
+            <p>Discovery Share Ver.0.1</p>
+        </footer>
+
+    </main>
+
+
+    <!-- jQueryの読み込み -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Firebase・JavaScriptの読み込み -->
+    <script type="module" src="js/script.js"></script>
+
+</body>
+
+</html>

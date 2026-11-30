@@ -1,0 +1,269 @@
+
+/* ========================================
+   01 全体の設定
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f7f9;
+    color: #243746;
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+h1, h2, p {
+    margin: 0;
+}
+
+
+/* ========================================
+   02 アプリ全体のレイアウト
+======================================== */
+
+#discovery-share {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+
+/* ========================================
+   03 ヘッダー
+======================================== */
+
+.hero {
+    background-color: #193b50;
+    color: #ffffff;
+    padding: 32px 24px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    color: #b8d5e2;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.hero > p:last-child {
+    color: #d3e6f0;
+}
+
+
+/* ========================================
+   04 共通カード
+======================================== */
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dfe7ec;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+    color: #193b50;
+    font-size: 19px;
+}
+
+
+/* ========================================
+   05 入力フォーム
+======================================== */
+
+.form-group {
+    margin-top: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dfe7ec;
+    border-radius: 8px;
+    background-color: #fafcfd;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid #3979b8;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #8997a0;
+}
+
+
+/* ========================================
+   06 投稿ボタン
+======================================== */
+
+#send {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background-color: #3979b8;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#send:hover {
+    background-color: #2d6397;
+}
+
+#send:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#status {
+    color: #3979b8;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.privacy-note {
+    color: #667985;
+    font-size: 12px;
+    margin-top: 16px;
+}
+
+
+/* ========================================
+   07 投稿一覧
+======================================== */
+
+.feed {
+    margin-top: 32px;
+}
+
+.feed-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.feed-heading h2 {
+    font-size: 20px;
+    color: #193b50;
+}
+
+.feed-heading p {
+    color: #667985;
+    font-size: 13px;
+}
+
+#empty {
+    text-align: center;
+    color: #667985;
+    padding: 24px 0;
+}
+
+
+/* ========================================
+   08 投稿カード
+======================================== */
+
+.post-card {
+    overflow-wrap: anywhere;
+}
+
+.post-name {
+    color: #667985;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.post-label {
+    color: #3979b8;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.post-action {
+    color: #193b50;
+    font-weight: bold;
+    white-space: pre-wrap;
+}
+
+.post-discovery {
+    font-size: 14px;
+    white-space: pre-wrap;
+}
+
+.post-card hr {
+    border: none;
+    border-top: 1px solid #dfe7ec;
+    margin: 16px 0;
+}
+
+
+/* ========================================
+   09 フッター
+======================================== */
+
+footer {
+    text-align: center;
+    color: #667985;
+    font-size: 11px;
+    padding: 24px 0;
+}
+
+
+/* ========================================
+   10 スマートフォン対応
+======================================== */
+
+@media screen and (max-width: 600px) {
+
+    #discovery-share {
+        padding: 16px 12px;
+    }
+
+    .hero {
+        padding: 24px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+}
