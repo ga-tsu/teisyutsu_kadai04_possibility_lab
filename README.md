@@ -15,7 +15,7 @@ Discovery Share ～誰かの発見が、あなたの可能性に。～
 
 ## ③アプリのデプロイURL
 
-（GitHub Pagesで公開後、URLを記載）
+https://ga-tsu.github.io/teisyutsu_kadai04_possibility_lab/
 
 ## ④工夫した点・こだわった点
 
